@@ -26,7 +26,7 @@ module.exports = async ({ github, context }) => {
 
   let todoList = '';
   if (todos.length === 0) {
-    todoList = '- No open tasks 🎉';
+    todoList = '- No open tasks';
   } else {
     todoList = todos.map(t => {
       return '- **[' + t.repoName + ']** [' + t.title + '](' + t.url + ')';
