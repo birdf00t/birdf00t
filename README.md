@@ -6,7 +6,7 @@
 
 ### 🚧 Issues
 <!-- START_TODO_ISSUES -->
-- No open tasks 🎉
+- No open tasks
 <!-- END_TODO_ISSUES -->
 
 ---
