@@ -15,7 +15,6 @@
 <!-- START_PAPERS -->
 `Total Completed: 17 papers`
 
-- 📖 [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://github.com/birdf00t/birdf00t/issues/19)
 - 📖 [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](https://github.com/birdf00t/birdf00t/issues/2)
 -  [Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows](https://github.com/birdf00t/birdf00t/issues/18)
 -  [A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases](https://github.com/birdf00t/birdf00t/issues/17)
@@ -30,9 +29,10 @@
 -  [Algorithmic Principles of Remote PPG](https://github.com/birdf00t/birdf00t/issues/9)
 -  [Remote plethysmographic imaging using ambient lig](https://github.com/birdf00t/birdf00t/issues/7)
 -  [A Path Towards Autonomous Machine Intelligence](https://github.com/birdf00t/birdf00t/issues/6)
+-  [V-JEPA 2.1: Unlocking Dense Features](https://github.com/birdf00t/birdf00t/issues/5)
 <!-- END_PAPERS -->
 
 <!-- START_KEYWORDS -->
-- 🏷️ `Large Language Models (LLMs)`, `deep learning`, `Knowledge Graphs`, `Remote Photoplethysmography (rPPG)`, `Benchmark`, `Relational Databases (RDB)`, `Gödel Machine`, `World Models`, `Self-Supervised Learning`, `prompt optimization`
+- 🏷️ `Large Language Models (LLMs)`, `deep learning`, `Knowledge Graphs`, `Remote Photoplethysmography (rPPG)`, `Benchmark`, `Relational Databases (RDB)`, `Gödel Machine`, `World Models`, `Self-Supervised Learning`, `neural networks`
 <!-- END_KEYWORDS -->
 
