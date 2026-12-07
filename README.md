@@ -6,10 +6,7 @@
 
 ### 🚧 Issues
 <!-- START_TODO_ISSUES -->
-- **[ontology_ver2]** [Support composite foreign keys](https://github.com/birdf00t/ontology_ver2/issues/4)
-- **[ontology_ver2]** [save, oracle RDF Graph](https://github.com/birdf00t/ontology_ver2/issues/8)
-- **[ontology_ver2]** [Generate ontology for works_cycles DB (65 tables)](https://github.com/birdf00t/ontology_ver2/issues/5)
-- **[ontology_ver2]** [Add Oracle DB connector](https://github.com/birdf00t/ontology_ver2/issues/2)
+- No open tasks
 <!-- END_TODO_ISSUES -->
 
 ---
